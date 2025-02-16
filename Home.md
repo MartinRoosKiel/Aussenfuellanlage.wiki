@@ -4,7 +4,8 @@
 Um zu fast jeder Zeit an Pressluft zu kommen haben sich Aussenfüllanlagen bewährt.
 In diesem Projekt soll eine einfache Lösung vorgestellt werden.
 Sie besteht aus leicht verfügbaren Bauteilen ( größtenteils Arduino ) und soll unter 50€ kosten.
-Anforderungen: 
+
+## Anforderungen: 
     • Einloggen von registrierten Nutzern
     • Starten des Füllvorgangs
     • Enden des Füllvorgangs
@@ -39,7 +40,7 @@ Möglichst kostengünstig eine Möglichkeit schaffen einen Kompressor zu starten
 Zusammenbau: 
 
 LCD mit Potentiometer und Widerstand versehen, entsprechend der Verkabelung mit dem Prototyp-Shield verbinden
-RFID-Shiels mit der entsprechenden Verkabelung mit dem Prototyp-Shield verbinden
+RFID-Shield mit der entsprechenden Verkabelung mit dem Prototyp-Shield verbinden
 SD-Schild mit dem Prototyp-Shield verbinden
 Die vier Taster mit dem Prototyp-Shield verbinden
 
