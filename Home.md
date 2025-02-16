@@ -1,6 +1,6 @@
-Kostengünstige Aussenfüllanlage
+# Kostengünstige Aussenfüllanlage
 
-Abstrakt:
+## Abstrakt:
 Um zu fast jeder Zeit an Pressluft zu kommen haben sich Aussenfüllanlagen bewährt.
 In diesem Projekt soll eine einfache Lösung vorgestellt werden.
 Sie besteht aus leicht verfügbaren Bauteilen ( größtenteils Arduino ) und soll unter 50€ kosten.
@@ -13,12 +13,13 @@ Anforderungen:
     • automatischer Stopp nach 30 Minuten
     • BackUp-Funktionalität
 
-kommerzielle Lösungen: 
+## kommerzielle Lösungen: 
 Es gibt verschieden Lösungen inkl. Luftmassenmessung.
 Diese Kosten ab 2000 €
 Zielsetzung: 
 Möglichst kostengünstig eine Möglichkeit schaffen einen Kompressor zu starten und zu stoppen.
-Materialbedarf: 
+
+## Materialbedarf: 
     1. Arduino Mega 2560
     2. 16x2 LCD 
     3. RFID R522
@@ -44,8 +45,8 @@ Die vier Taster mit dem Prototyp-Shield verbinden
 
 Software einspielen
 
-Bedienung:
-User:
+## Bedienung:
+### User:
 
 Bei Willkommensbildschirm 
     • Nutzer-Tag vor den Kartenleser halten
@@ -56,7 +57,8 @@ Bei Name + Kontostand
 
 Bei Füllen läuft
     • Füllen Stop → Füllvorgang wird beendet
-Admin:
+
+### Admin:
 
 Nutzer hinzufügen
     • Name, Tag-Nummer und ggfs. Kontostand auf Karte schreiben
@@ -65,5 +67,52 @@ Nutzer hinzufügen
 BackUp erstellen
     • einloggen, Karte wechseln und ausloggen
 
-Konfiguration:
+## Konfiguration:
 Es besteht die Möglichkeit im Programm den Punkt „debug“ auf 'false' zu setzen und so alle seriellen Ausgaben zu verhindern.
+
+## Anschlußbelegung:
+
+### RFID
+innen 7-fach Pinheader - Stecker 7-Pol
+
+Bez.		Farbe	Stecker-#	Pin-#
+MISO	gelb	5			50
+SCK		blau	4			52
+SDA / SS	weiss	3			53
+MOSI	grün	2			51
+GND	braun	7			GND
+3,3		rot		1     			3,3 Volt
+RST
+		grau	6
+
+### Display
+innen 16-fach Pinheader - Gehäuse Stecker 8-Pol
+
+Bez.		Farbe	Stecker-#	Pin-#
+DB7		rosa	8 			4
+DB6		grau	7			5
+DB5		gelb	6			6
+DB4		grün	5			7
+E		blau	2			8
+RS 		weiss	3			9
+VDD	rot		1			5 Volt
+GND	braun	4			GND	
+
+### Cardreader
+6-fach Pinheader
+
+Bez.		Farbe	Stecker-#	Pin-#
+MISO	gelb				50
+SCK		blau				52
+SDA / SS	weiss				43
+MOSI	grün				51
+GND	braun				GND
+3,3		rot		     			5 Volt
+
+
+### Relais
+
+Bez.		Farbe	Stecker-#	Pin-#
+In1		grün				31
+Vcc		rot					5V
+Gnd	schwarz				GND
